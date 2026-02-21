@@ -1,0 +1,20 @@
+import 'package:flutter/material.dart';
+import 'package:testing_project/screens/my_home_screen.dart';
+
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  // This widget is the root of your application.
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Flutter test',
+      debugShowCheckedModeBanner: false,
+      home: const MyHomeScreen(),
+    );
+  }
+}
